@@ -1,0 +1,6 @@
+project-root/
+    README.md    #project overview, title, team, abstract
+    docs/        #documentation
+    src/         #source code
+    tests/       #unit tests
+    .gitignore   #files Git should ignore
